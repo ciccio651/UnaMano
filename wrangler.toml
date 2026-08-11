@@ -1,0 +1,22 @@
+name = "unamano-it"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = "dist"
+
+# ── KV Namespace per il log admin ──────────────────────────────
+# Dopo aver creato il namespace con:
+#   npx wrangler kv namespace create ADMIN_LOG
+# Inserisci qui l'id reale che wrangler ti restituisce
+[[kv_namespaces]]
+binding = "ADMIN_LOG"
+id = "PLACEHOLDER_KV_ID"
+preview_id = "PLACEHOLDER_KV_PREVIEW_ID"
+
+# ── Variabili d'ambiente (NON segreti) ─────────────────────────
+[vars]
+APP_NAME = "UnaMano.it"
+APP_ENV  = "production"
+
+# ── Segreti (impostali con wrangler secret put) ────────────────
+# npx wrangler pages secret put GEMINI_API_KEY
+# npx wrangler pages secret put ADMIN_SECRET

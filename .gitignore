@@ -1,0 +1,41 @@
+# ── Dipendenze ────────────────────────────────
+node_modules/
+
+# ── Build output ──────────────────────────────
+dist/
+build/
+.output/
+
+# ── Environment & segreti ─────────────────────
+.env
+.env.local
+.env.production
+.env.staging
+.env*.local
+!.env.example
+
+# ── Cloudflare / Wrangler ─────────────────────
+.wrangler/
+.dev.vars
+
+# ── Log ───────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Coverage & test ───────────────────────────
+coverage/
+.nyc_output/
+
+# ── Editor & OS ───────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+.idea/
+
+# ── TypeScript ────────────────────────────────
+*.tsbuildinfo
+
+# ── Vite ──────────────────────────────────────
+.vite/
